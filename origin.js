@@ -1,7 +1,7 @@
 
 import { connect } from 'cloudflare:sockets';
 
-let userID = '';
+let userID = 'f6e52008863fffef0c99799b33d93613';
 let proxyIP = '';
 let DNS64Server = '';
 //let sub = '';
